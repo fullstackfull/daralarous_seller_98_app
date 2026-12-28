@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "491243318292",
+    "project_id": "dar-alarous",
+    "storage_bucket": "dar-alarous.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491243318292:android:278b118ce44b7609ef0b01",
+        "android_client_info": {
+          "package_name": "com.daralarous.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "491243318292-ls2g7an1gfbbjmhctck1jed2i398trgr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.daralarous.app",
+            "certificate_hash": "d22907b3b6c16c19dcff4b3f1afca7779625233f"
+          }
+        },
+        {
+          "client_id": "491243318292-vmgd2f3h5kkp4s4umhfdgaj6smg6luh1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.daralarous.app",
+            "certificate_hash": "5f43b3b4b6c8b987cf25b421f60847c0c1072376"
+          }
+        },
+        {
+          "client_id": "491243318292-t1eknm90bvesjgiv2jmubutm3aqlb1gk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ-NyfCOdobBlWvm3b0fyf8P5z3ioxit0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "491243318292-puqjdfolhdeo4ppb6s4ir7biancnnjvh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "491243318292-j6qgnbtc802nk88cftlijc5iovib69ib.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.daralarous.app"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491243318292:android:954236ad468d127aef0b01",
+        "android_client_info": {
+          "package_name": "com.daralarous.seller"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "491243318292-t1eknm90bvesjgiv2jmubutm3aqlb1gk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ-NyfCOdobBlWvm3b0fyf8P5z3ioxit0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "491243318292-puqjdfolhdeo4ppb6s4ir7biancnnjvh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "491243318292-j6qgnbtc802nk88cftlijc5iovib69ib.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.daralarous.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

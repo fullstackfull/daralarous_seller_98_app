@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>491243318292-fhnjfo0u247m8mdatroma5mrfjq2rj65.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.491243318292-fhnjfo0u247m8mdatroma5mrfjq2rj65</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>491243318292-ls2g7an1gfbbjmhctck1jed2i398trgr.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDSCTziA_gF3wHwor7Kpju1Ryx_sV5R6ag</string>
+	<key>GCM_SENDER_ID</key>
+	<string>491243318292</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.daralarous.seller</string>
+	<key>PROJECT_ID</key>
+	<string>dar-alarous</string>
+	<key>STORAGE_BUCKET</key>
+	<string>dar-alarous.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:491243318292:ios:5b9e3f2d2b7f102eef0b01</string>
+</dict>
+</plist>
