@@ -1,0 +1,201 @@
+{
+    "what_this_is": "The brand of this shop, written once. The website, the two panels, the letters and the papers are drawn from it by scripts/brand/apply.php; the two apps by the same tool in their own repositories. Change it here and run the tool.",
+    "key": "daralarous",
+    "name": {
+        "ar": "دار العروس",
+        "en": "Dar Al Arous",
+        "short": "DA"
+    },
+    "domain": "daralarous.com",
+    "colours": {
+        "fuchsia": "#D63384",
+        "wine": "#4A0E2C",
+        "pink": "#F8D9E8",
+        "beige": "#F0E9E4",
+        "white": "#FFFFFF",
+        "gold": "#F6C667",
+        "fuchsia_line": "#D40E73",
+        "silk": "#F3A6C8",
+        "warm_grey": "#8D8783",
+        "charcoal": "#1C1A1A"
+    },
+    "fonts": {
+        "ar": {
+            "name": "El Messiri",
+            "in_arabic": "المسيري",
+            "id": "el_messiri",
+            "file": "el-messiri",
+            "static": "ElMessiri",
+            "stand_in": "95%",
+            "measure": {
+                "size-adjust": "100%",
+                "ascent-override": "70.4%",
+                "descent-override": "29.6%",
+                "line-gap-override": "20%"
+            }
+        },
+        "en": {
+            "name": "Manrope",
+            "in_arabic": "مانروب",
+            "id": "manrope",
+            "file": "manrope",
+            "stand_in": "99%"
+        }
+    },
+    "logos": {
+        "on_light": {
+            "file": "logo/on-light.svg",
+            "picture": "logo/on-light.png",
+            "width": 200,
+            "height": 190.48
+        },
+        "on_dark": {
+            "file": "logo/on-dark.svg",
+            "picture": "logo/on-dark.png",
+            "width": 200,
+            "height": 190.48
+        },
+        "sign_on_light": {
+            "file": "logo/sign-on-light.svg",
+            "picture": "logo/sign-on-light.png",
+            "width": 120,
+            "height": 89.55
+        },
+        "sign_on_dark": {
+            "file": "logo/sign-on-dark.svg",
+            "picture": "logo/sign-on-dark.png",
+            "width": 120,
+            "height": 89.63
+        }
+    },
+    "header": {
+        "use": "sign",
+        "height": 62
+    },
+    "least": {
+        "logo": 160,
+        "sign": 72
+    },
+    "roles": {
+        "light": {
+            "primary": "#D40E73",
+            "on_primary": "#FFFFFF",
+            "accent": "#F6C667",
+            "on_accent": "#4A0E2C",
+            "background": "#FDF5F8",
+            "surface": "#FFFFFF",
+            "surface_alt": "#F8E3ED",
+            "text": "#4A0E2C",
+            "muted_text": "#7C4A62",
+            "border": "#EFCFDD",
+            "highlight": "#F3A6C8",
+            "success": "#2A6B45",
+            "warning": "#80500A",
+            "error": "#A83A12",
+            "glass_tint": "#FFFFFF"
+        },
+        "dark": {
+            "primary": "#F3A6C8",
+            "on_primary": "#4A0E2C",
+            "accent": "#F6C667",
+            "on_accent": "#4A0E2C",
+            "background": "#1F0512",
+            "surface": "#330A1F",
+            "surface_alt": "#4A0E2C",
+            "text": "#FDF3F8",
+            "muted_text": "#DDB3C6",
+            "border": "#6E2849",
+            "highlight": "#F07DB2",
+            "success": "#9BD3B0",
+            "warning": "#F0BE62",
+            "error": "#FFB59A",
+            "glass_tint": "#330A1F"
+        }
+    },
+    "charts": {
+        "day": [
+            "#D63384",
+            "#C28027",
+            "#457FB6",
+            "#CD5130",
+            "#8C52AA",
+            "#408C5D"
+        ],
+        "night": [
+            "#D961A1",
+            "#D08C28",
+            "#599DD9",
+            "#E75F42",
+            "#9A76D6",
+            "#48A37F"
+        ]
+    },
+    "families": {
+        "leaf": {
+            "row": [
+                "#1F0512",
+                "#4A0E2C",
+                "#8F1D56",
+                "#D63384",
+                "#F09AC3",
+                "#F8D9E8",
+                "#FDF3F8"
+            ]
+        },
+        "sand": {
+            "row": [
+                "#3D2A05",
+                "#7D5A10",
+                "#B98A2A",
+                "#F6C667",
+                "#FBE3B0",
+                "#F0E9E4"
+            ]
+        },
+        "paper": {
+            "row": [
+                "#D8BDC6",
+                "#EFCFDD",
+                "#F8E3ED",
+                "#FDF5F8",
+                "#FFFFFF"
+            ]
+        },
+        "bloom": {
+            "row": [
+                "#3A0620",
+                "#8C0F4E",
+                "#D40E73",
+                "#F3A6C8",
+                "#FBE0EC"
+            ]
+        },
+        "mark": {
+            "row": [
+                "#10291A",
+                "#2A6B45",
+                "#4E9A6C",
+                "#9BD3B0",
+                "#E1F2E7"
+            ]
+        },
+        "warn": {
+            "row": [
+                "#2E1C05",
+                "#7A4A08",
+                "#B87A1F",
+                "#E9B04A",
+                "#FAEACB"
+            ]
+        },
+        "loss": {
+            "row": [
+                "#3D1206",
+                "#93300F",
+                "#C94F26",
+                "#F5A98D",
+                "#FCE5DC"
+            ]
+        }
+    }
+}
