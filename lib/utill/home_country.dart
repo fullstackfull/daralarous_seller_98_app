@@ -13,7 +13,7 @@ class HomeCountry {
   });
 
   static const HomeCountry ofThisShop =
-      HomeCountry(code: 'SY', currency: 'SYP', dialCode: '+963');
+      HomeCountry(code: 'KW', currency: 'KWD', dialCode: '+965');
 
   /// Two letters, in capitals.
   final String code;

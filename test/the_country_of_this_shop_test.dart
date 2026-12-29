@@ -8,11 +8,11 @@ import 'package:syriacosmeticsmanger/utill/home_country.dart';
 /// The app goes by the country of the shop it was built for. It went by Saudi Arabia in every shop, so a telephone number written without
 /// a code was taken for a Saudi one, and a shop outside the Gulf that opened a second country opened on Saudi Arabia.
 void main() {
-  /// This is a shop of Syria.
+  /// This is a shop of Kuwait.
   test('this shop is a shop of its own country', () {
-    expect(HomeCountry.ofThisShop.code, 'SY');
-    expect(HomeCountry.ofThisShop.currency, 'SYP');
-    expect(HomeCountry.ofThisShop.dialCode, '+963');
+    expect(HomeCountry.ofThisShop.code, 'KW');
+    expect(HomeCountry.ofThisShop.currency, 'KWD');
+    expect(HomeCountry.ofThisShop.dialCode, '+965');
   });
 
   group('elsewhere', () {
