@@ -94,12 +94,12 @@ class AuraLight {
     stageAbove: Color(0x1FF4C665),
     stageBelow: Color(0x57DF4F93),
     flash: Color(0x57F7C566),
-    lamp: <Color>[Color(0xFFB52570), Color(0xFF8F1D55), Color(0xFFD40E73)],
+    lamp: <Color>[Color(0xFFB52570), Color(0xFF8F1D55), Color(0xFFC60C6B)],
     onLamp: Color(0xFFFDF5F8),
     lampEdge: Color(0x29FFFFFF),
     lampShadow: <BoxShadow>[
       BoxShadow(
-          color: Color(0x99D40E73),
+          color: Color(0x99C60C6B),
           blurRadius: 40,
           spreadRadius: -18,
           offset: Offset(0, 26)),

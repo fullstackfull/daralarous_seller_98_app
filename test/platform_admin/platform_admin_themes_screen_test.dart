@@ -798,7 +798,7 @@ void main() {
           tester, ManagementShell.button('Colours and motion'));
       await ManagementShell.press(tester, find.text('#F6C667'));
       expect(find.text('Colours of the brand'), findsOneWidget);
-      await ManagementShell.press(tester, find.byTooltip('#D40E73'));
+      await ManagementShell.press(tester, find.byTooltip('#C60C6B'));
       await ManagementShell.press(
           tester, ManagementShell.button('Use this colour'));
       await ManagementShell.press(
@@ -808,7 +808,7 @@ void main() {
       expect(bodyOf(shell.sent('POST /theme-look').single), <String, Object?>{
         'stamp': stamp,
         'look': <String, Object?>{
-          'light': <String, Object?>{'accent': '#D40E73'},
+          'light': <String, Object?>{'accent': '#C60C6B'},
         },
       });
     });

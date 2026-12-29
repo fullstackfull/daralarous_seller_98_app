@@ -82,7 +82,7 @@ Product _withKinds(Product product) => Product.fromJson(<String, dynamic>{
       ...product.toJson(),
       'colors_formatted': <Map<String, String>>[
         <String, String>{'name': 'Forest', 'code': '#571134'},
-        <String, String>{'name': 'Rose', 'code': '#F096BC'},
+        <String, String>{'name': 'Rose', 'code': '#EF97BC'},
         <String, String>{'name': 'Ivory', 'code': '#FCF5FA'},
       ],
       'choice_options': <Map<String, dynamic>>[

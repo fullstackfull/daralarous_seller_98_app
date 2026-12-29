@@ -46,7 +46,7 @@ class AuraPalette {
     required this.series,
   });
 
-  static const Color forest = Color(0xFFD40E73);
+  static const Color forest = Color(0xFFC60C6B);
   static const Color ivory = Color(0xFFFDF5F8);
   static const Color sand = Color(0xFFF6C667);
   static const Color sage = Color(0xFFE2C8DA);

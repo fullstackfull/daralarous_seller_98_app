@@ -76,9 +76,12 @@
         "logo": 160,
         "sign": 72
     },
+    "launch": {
+        "ground": "#D40E73"
+    },
     "roles": {
         "light": {
-            "primary": "#D40E73",
+            "primary": "#C60C6B",
             "on_primary": "#FFFFFF",
             "accent": "#F6C667",
             "on_accent": "#4A0E2C",
@@ -165,7 +168,7 @@
             "row": [
                 "#3A0620",
                 "#8C0F4E",
-                "#D40E73",
+                "#C60C6B",
                 "#F3A6C8",
                 "#FBE0EC"
             ]

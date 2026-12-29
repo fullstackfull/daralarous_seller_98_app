@@ -81,7 +81,7 @@ void main() {
   });
 
   test('the five colours of the house never change', () {
-    expect(AuraPalette.forest, const Color(0xFFD40E73));
+    expect(AuraPalette.forest, const Color(0xFFC60C6B));
     expect(AuraPalette.ivory, const Color(0xFFFDF5F8));
     expect(AuraPalette.sand, const Color(0xFFF6C667));
     expect(AuraPalette.sage, const Color(0xFFE2C8DA));
