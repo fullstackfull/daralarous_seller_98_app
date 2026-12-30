@@ -62,7 +62,7 @@
                 },
                 {
                     "key": "pure_ivory",
-                    "name": "Dar Al Arous Pure Ivory",
+                    "name": "Dar Al Arous Pure",
                     "about": "Quiet light surfaces, wide margins and almost no glass",
                     "picture": "http://localhost/assets/aura/starters/pure_ivory.webp",
                     "pages": [
@@ -78,7 +78,7 @@
                 },
                 {
                     "key": "forest",
-                    "name": "Dar Al Arous Forest",
+                    "name": "Dar Al Arous Evening",
                     "about": "Deep scenes with light type",
                     "picture": "http://localhost/assets/aura/starters/forest.webp",
                     "pages": [
